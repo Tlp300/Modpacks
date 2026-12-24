@@ -418,7 +418,7 @@ hash = "a57546fb67f99a15222bc73cb3de4fceb419cd09ff5b667aa1833b2fb3e1315f"
 
 [[files]]
 file = "config/reliable_remover/removal.json"
-hash = "e5d1ca61b6343d631b6862bda35f1770ae09c1aa09e048edc82bb2a4fa466c7c"
+hash = "07ccf44ec6e435e46ecf0d2df6fb9b53716dbd66ab10e5d7a08fe2419dfd2de6"
 
 [[files]]
 file = "config/runiclib.json"

@@ -8,7 +8,8 @@
 			"storagenetwork:crafting_remote",
 			"storagenetwork:picker_remote",
 			"storagenetwork:builder_remote",
-			"storagenetwork:expanded_remote"
+			"storagenetwork:expanded_remote",
+			"storagenetwork:collector_remote"
         ]
     }
 ]
