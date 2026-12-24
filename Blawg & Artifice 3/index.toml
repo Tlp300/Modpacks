@@ -113,10 +113,6 @@ file = "config/ctm.toml"
 hash = "d3068021f3b4be652dc046f688aab061a6acaa0ba437fb0efcf5d577389eba8d"
 
 [[files]]
-file = "config/cupboard.json"
-hash = "aa0b18642df9fb56c45e03c948b614f158b792c15b85cf0094af1dcca516ec3a"
-
-[[files]]
 file = "config/curios-client.toml"
 hash = "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc"
 
@@ -155,10 +151,6 @@ hash = "b78e1a745d5080dc2e50dd192982aeb59f32b1645626b77ac38a2b725ea52122"
 [[files]]
 file = "config/emi.css"
 hash = "ef29ffa364bb9d68611e126c57a99c3a0aa29f3c080dd935ffbcd66cf17691e6"
-
-[[files]]
-file = "config/enchdesc.json"
-hash = "69e1df6089b71c3c2fe2c7cf6760937094fd22434111f527229a9fcea3f90bc5"
 
 [[files]]
 file = "config/etched-client.toml"
@@ -383,10 +375,6 @@ hash = "67a89595847a2014763cc02ff73cc91273d8bc4cc68a3385025d5f2fe10f1549"
 [[files]]
 file = "config/packetfixer.properties"
 hash = "5b0126231fd0a8669547e4659bd597442904d5210186f740fe6968fc52dc48c7"
-
-[[files]]
-file = "config/patchouli-client.toml"
-hash = "d289f4c7540e3e24bcf6bbf3f5a2aaaf87ccf58027d2213e40497fc627422068"
 
 [[files]]
 file = "config/pocket-repose-client.toml"
@@ -757,7 +745,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "1e56f528d8e21b0cf9c52c3d6deea2a4eafa408170b39a070195dbf66617f373"
+hash = "cf8c5f2a139a2571d0d4b8be2b7463255cca721ae4a5741ec71595b7ab530e71"
 metafile = true
 
 [[files]]
@@ -767,7 +755,7 @@ metafile = true
 
 [[files]]
 file = "mods/ctm.pw.toml"
-hash = "ff55f6dd98968c446e32885ec0eae66ee882071f8a4efbf1486e57590778b2eb"
+hash = "38052af2c657d6c1126875e55226ff1fc3cd111c10cfd8327379de03aae247c8"
 metafile = true
 
 [[files]]
@@ -787,12 +775,12 @@ metafile = true
 
 [[files]]
 file = "mods/ears.pw.toml"
-hash = "529d41f1feaeb33ca45a3fd0597529556e83b6832827c73a8ef1d7df0a9ba55d"
+hash = "a60b033331d53322f4c1b5751bc683827d8e1d80e5acbc39eaf93814aaa010e6"
 metafile = true
 
 [[files]]
 file = "mods/embeddium.pw.toml"
-hash = "a1575677daaaf6ea6dac12e5a10073e34025e5ca2c35b6d36ad4a5a0edbc0e82"
+hash = "a74b2d65c286896335b454f61f18be630d0f13767626ebb118584907d1d37112"
 metafile = true
 
 [[files]]
@@ -822,7 +810,7 @@ metafile = true
 
 [[files]]
 file = "mods/extreme-sound-muffler.pw.toml"
-hash = "978586ac2d00b1117b6af9a977dd8fa7d1e29b683aa0d13fc0f6455d7cade48c"
+hash = "7320fd87f159717c76caa5fdceed3aa2994963529bef19f649ad234d1af01b70"
 metafile = true
 
 [[files]]
@@ -837,7 +825,7 @@ metafile = true
 
 [[files]]
 file = "mods/figura.pw.toml"
-hash = "1653f961ea26d9d19a8a13aec3f2c92f955bf5992c199a7b14f477ec33b5394b"
+hash = "95cc6a4e81dad7cdd02cad09a4c39f5cf90f950a68af3bff646f857d78bf791c"
 metafile = true
 
 [[files]]
@@ -962,17 +950,12 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "b3e71651872a93caf8dab6e0517617e987a8a05bcf62a333963a7e209febfb48"
+hash = "1f78154dc1efc36262797d48bdf982a7d54b05ed771aabd9840ad05aee23e06c"
 metafile = true
 
 [[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "c1629f045dd324a286871a1d2503bb0cf22cdb8a354da2d07dc7cef3e9afcada"
-metafile = true
-
-[[files]]
-file = "mods/patchouli.pw.toml"
-hash = "b2cb681aaf3e6085148392a06d40899239dc299aaf5ce0adf168fc225d922c97"
 metafile = true
 
 [[files]]
@@ -1032,7 +1015,7 @@ metafile = true
 
 [[files]]
 file = "mods/searchables.pw.toml"
-hash = "2cb8dd9a3944a6430b49916a4fe1b6cf0bd7efd907054f8e679a02717149404f"
+hash = "a84f8e46ba2d693bfbdec682ca66213e2e0783395c9af34f8b22d460d3952a4c"
 metafile = true
 
 [[files]]
