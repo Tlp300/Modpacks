@@ -1,6 +1,7 @@
 name = "Yttr"
 filename = "yttr-9.20.1152.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"

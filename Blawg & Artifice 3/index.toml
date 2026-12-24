@@ -726,7 +726,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "96204145e12506e0625d8b9bfa05aad54e9a62fd511bae39f0d57fcb5e39f4cc"
+hash = "d658d6e9437c3d7078f9d8bf3ae46e952990b198d278ce2b131f875e1ee5c296"
 metafile = true
 
 [[files]]
@@ -876,7 +876,7 @@ metafile = true
 
 [[files]]
 file = "mods/in-control.pw.toml"
-hash = "76f540bbde11b99c21e9edab6688b62138bd630dcf758251f4ea543619dc7e86"
+hash = "3e86e55a406d5c233458ff0a7defcaad90761f51c35a79f868863dca4656232e"
 metafile = true
 
 [[files]]
@@ -891,12 +891,12 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "a2277a000bcab08a8e0939dae7c8ef3b1db5327e2fa7bd37919e4e2f1b3c174d"
+hash = "2908739ce311577da4194fd74498ed37baf1e546f716736c1b408a20a7c92b70"
 metafile = true
 
 [[files]]
 file = "mods/lootr.pw.toml"
-hash = "e8b4876d403b4f4daab64bad9704a5b271a33031d1ff8d19d23ebd1e3b8dd39a"
+hash = "7695faaa8b2ebb26699dcc75ff0d8e54da6c5584c44e362e3319f68265563342"
 metafile = true
 
 [[files]]
@@ -961,7 +961,7 @@ metafile = true
 
 [[files]]
 file = "mods/pocket-repose.pw.toml"
-hash = "4ce5f89f9a6e9ce7664900db9a429c2db9ebf6c58f4cd32acee3481b0ca250f0"
+hash = "60eb9f403cf3225172983f509965a220017fb2293abc3f8b04ead09054d95f05"
 metafile = true
 
 [[files]]
@@ -1016,7 +1016,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "7f073e56ebad4ad34119c1502b62f9e70526bbe6e8a8550a6bffdaebcda45aa1"
+hash = "69fe56d2b9c2c1689e8bc90722b539ce888432c27bbe848e8256f65565600011"
 metafile = true
 
 [[files]]
@@ -1071,7 +1071,7 @@ metafile = true
 
 [[files]]
 file = "mods/yttr.pw.toml"
-hash = "c0c7b00e8e09b0cb0a8cec122513d586606fbde03037d55a08c472dcba3d5596"
+hash = "3a0208beddb6b5eeff93f6d55bab244ce851fe76fd873a7e017aef2bf2879548"
 metafile = true
 
 [[files]]
