@@ -3,7 +3,12 @@
         "action": "remove",
         "items": [
             "species:wicked_dope",
-            "pocket-repose:netherite_key"
+            "pocket-repose:netherite_key",
+			"storagenetwork:inventory_remote",
+			"storagenetwork:crafting_remote",
+			"storagenetwork:picker_remote",
+			"storagenetwork:builder_remote",
+			"storagenetwork:expanded_remote"
         ]
     }
 ]

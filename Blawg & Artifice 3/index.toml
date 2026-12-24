@@ -418,7 +418,7 @@ hash = "a57546fb67f99a15222bc73cb3de4fceb419cd09ff5b667aa1833b2fb3e1315f"
 
 [[files]]
 file = "config/reliable_remover/removal.json"
-hash = "09c2d8f1bbfccacc02b51543a3fc968852e06dffa2dfcbd8d9b3cd8822e44a95"
+hash = "e5d1ca61b6343d631b6862bda35f1770ae09c1aa09e048edc82bb2a4fa466c7c"
 
 [[files]]
 file = "config/runiclib.json"
@@ -727,6 +727,11 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "d658d6e9437c3d7078f9d8bf3ae46e952990b198d278ce2b131f875e1ee5c296"
+metafile = true
+
+[[files]]
+file = "mods/cognition-mod.pw.toml"
+hash = "b5a2154609438384efda868d2e8c59709c665d8172c1749c02681c50c1cc6ccc"
 metafile = true
 
 [[files]]
