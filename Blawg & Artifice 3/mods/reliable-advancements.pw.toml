@@ -1,0 +1,13 @@
+name = "Reliable Advancements"
+filename = "reliable_advancements-forge-1.20.1-4.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a1b4c35aca869c8706fb62060c36e3e6468dd503"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9040692
+project-id = 1527472

@@ -1,0 +1,13 @@
+name = "MnA: Arcane Adornment"
+filename = "arcado-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "31f59b6437cfe3bdf5a79de99dfafa81b8d6389e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10460798
+project-id = 1499235

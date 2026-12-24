@@ -1,0 +1,13 @@
+name = "Yttr"
+filename = "yttr-9.20.1152.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "24b8da768f7c40e9420dc321447e6c2333ce2185"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9725414
+project-id = 467267

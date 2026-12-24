@@ -1,0 +1,13 @@
+name = "You're in Grave Dangers"
+filename = "youre-in-grave-danger-forge-1.20.1-2.0.23.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "488f61ddc2b2df0e64d79ad677accd250f957bb8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9364370
+project-id = 1425889

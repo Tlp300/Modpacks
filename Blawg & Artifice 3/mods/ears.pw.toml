@@ -1,0 +1,13 @@
+name = "Ears (+ Snouts/Muzzles, Tails, Horns, Wings, and More)"
+filename = "ears-buzz-forge-2.2.1-c.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "34cd82b23e3368043a4bfcf17322370867645488"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8853898
+project-id = 412013

@@ -1,0 +1,13 @@
+name = "Mana and Artifice"
+filename = "mna-forge-1.20.1-4.0.1-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f3e572e812be84ce6d9c47a78fc94560a64c2c9c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10446446
+project-id = 406360

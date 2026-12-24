@@ -1,0 +1,5 @@
+# Pocket Repose settings for this player. They also apply on servers.
+
+[client]
+# Open pocket blocks look like a hallway leading into darkness, instead of a flat black opening (always flat black while a shader pack is on)
+hallwayShader = true

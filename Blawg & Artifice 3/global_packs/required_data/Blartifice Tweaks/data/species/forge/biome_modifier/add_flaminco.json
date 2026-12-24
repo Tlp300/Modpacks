@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#species:flaminco_spawns",
+  "spawners": {
+    "type": "species:flaminco",
+    "maxCount": 10,
+    "minCount": 3,
+    "weight": 65
+  }
+}
