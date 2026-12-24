@@ -1,6 +1,22 @@
 {
-   "pack": {
-      "pack_format": 9,
-      "description": "aauuugghh"
-   }
+  "pack": {
+    "description": "augh",
+    "pack_format": 9
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "enderstorage",
+        "path": "recipes/ender_chest"
+      },
+      {
+        "namespace": "enderstorage",
+        "path": "recipes/ender_tank"
+      },
+      {
+        "namespace": "enderstorage",
+        "path": "recipes/ender_pouch"
+      }
+    ]
+  }
 }

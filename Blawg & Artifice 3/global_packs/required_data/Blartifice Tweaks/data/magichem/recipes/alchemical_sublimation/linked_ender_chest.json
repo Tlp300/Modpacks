@@ -1,0 +1,27 @@
+{
+  "type": "magichem:sublimation",
+  "tier": 2,
+  "wisdom": 1,
+  "object": {
+    "item": "enderstorage:ender_chest",
+    "count": 1
+  },
+  "stages": [
+    {
+      "experience": 0,
+      "components": [
+        { "item": "minecraft:ender_pearl" },
+        { "item": "minecraft:blaze_rod" },
+        { "item": "minecraft:chest" },
+        { "item": "minecraft:blaze_rod" },
+		{ "item": "minecraft:ender_pearl" }
+      ],
+      "materia": [
+        { "item": "magichem:admixture_vessel", "count": 30 },
+        { "item": "magichem:admixture_alien", "count": 20 },
+        { "item": "magichem:admixture_travel", "count": 50 },
+        { "item": "magichem:essentia_ender", "count": 15 }
+      ]
+    }
+  ]
+}
