@@ -581,12 +581,8 @@ file = "defaultconfigs/mna-spells.toml"
 hash = "67e03302677840d69a308be6551ccdb0f722cd6f198476c3297893cbf20c37ef"
 
 [[files]]
-file = "global_packs/required_data/Blartifice Tweaks/data/magichem/tags/blocks/harmoniscope_high_priority.json"
-hash = "fceee87b26ebf0407b339df07808d3ce2e90d6f5c1d16454db17a6a0eb37e8fe"
-
-[[files]]
-file = "global_packs/required_data/Blartifice Tweaks/data/magichem/tags/blocks/harvestable_crystal.json"
-hash = "de623c705872af45f9ff225ced11ee60b624095ce50a37a203f4fd8113265e78"
+file = "global_packs/required_data/Blartifice Tweaks/data/minecraft/loot_table/blocks/chiseled_bookshelf.json"
+hash = "8301c215758e173af3b796944da665c59ab0e1245d745ddd78db1dc60ec051cc"
 
 [[files]]
 file = "global_packs/required_data/Blartifice Tweaks/data/mna/recipes/manaweaving/animus_dust.json"
