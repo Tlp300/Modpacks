@@ -581,7 +581,7 @@ file = "defaultconfigs/mna-spells.toml"
 hash = "67e03302677840d69a308be6551ccdb0f722cd6f198476c3297893cbf20c37ef"
 
 [[files]]
-file = "global_packs/required_data/Blartifice Tweaks/data/minecraft/loot_table/blocks/chiseled_bookshelf.json"
+file = "global_packs/required_data/Blartifice Tweaks/data/minecraft/loot_tables/blocks/chiseled_bookshelf.json"
 hash = "8301c215758e173af3b796944da665c59ab0e1245d745ddd78db1dc60ec051cc"
 
 [[files]]
