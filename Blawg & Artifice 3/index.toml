@@ -446,7 +446,7 @@ hash = "5e524d3fb9ebcd0a0fb25655adfb0134919267781db239c3098b5734340ddbaa"
 
 [[files]]
 file = "config/supplementaries-common.toml"
-hash = "0ec0c0ef3729d1135c51135fd7275807f72e293d20edafa30646040ac17773ad"
+hash = "3ff1c3ee3a6c57dd4013e70ecb31f701b033831f5802d1a1553a46c99ef07a1d"
 
 [[files]]
 file = "config/taxfreelevels.json"
