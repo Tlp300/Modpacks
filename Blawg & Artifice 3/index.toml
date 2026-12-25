@@ -574,7 +574,7 @@ hash = "9e5046ac0b9f6d27945b689657835bff24310aec7b11f7461c972b514d0e0658"
 
 [[files]]
 file = "defaultconfigs/mna-general.toml"
-hash = "669be6d940faceb223c299e5b7617d90e009f3c0a37c1f4cbae1c801c3ba8ab6"
+hash = "b73a6e44a4fe518f81c5ecdd6bdc7a9776efb5c0dee628c58199310ff9e3b117"
 
 [[files]]
 file = "defaultconfigs/mna-spells.toml"
@@ -666,7 +666,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "global_packs/required_data/MagiChem Mellow Out/pack.mcmeta"
-hash = "9f7ab6191a278e178dd6c724cf6ba2f33279deb33a325d658da4b66fd8684044"
+hash = "de6cb05800afc58d0d8bc4f4e5cbbde0e95d3de3a9916c14941eb0e3316b0aa0"
 
 [[files]]
 file = "global_packs/required_data/Merciful Beginnings/data/mercy/advancements/given_mercy.json"

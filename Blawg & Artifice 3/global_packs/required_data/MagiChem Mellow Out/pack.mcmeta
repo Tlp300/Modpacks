@@ -35,10 +35,6 @@
       },
       {
         "namespace": "magichem",
-        "path": "recipes/progression/tier_2/centrifuge"
-      },
-      {
-        "namespace": "magichem",
         "path": "recipes/progression/tier_2/conjurer"
       },
       {
@@ -68,13 +64,6 @@
       {
         "namespace": "magichem",
         "path": "recipes/progression/tier_4/eldrin_orrery"
-      },
-      {
-        "namespace": "magichem",
-        "path": "recipes/progression/tier_4/grand_centrifuge"
-      },
-      {
-        "path": "recipes/progression/tier_4/grand_fusery"
       },
       {
         "namespace": "magichem",
