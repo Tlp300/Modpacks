@@ -18,27 +18,27 @@ hash = "232e6e03c16b2d664ffbca9014dc72da2ff952b514d514087288fda1237dbaed"
 
 [[files]]
 file = "config/alexscaves_biome_generation/abyssal_chasm.json"
-hash = "d286a521c5fd852ef189e15f02952d3e6f529efbb67fe769d88d45183279c3b9"
+hash = "28e4976e0bb23d74b6daf535fb343ecfc2e207b10965c9f6bace11e1dbe22a9c"
 
 [[files]]
 file = "config/alexscaves_biome_generation/candy_cavity.json"
-hash = "02120d68d535ce346b1d66d42a039a0683ee4432b8537d70fbb2f1bf59c4d364"
+hash = "70eb25467d7c9d389170d22943e56e37bffe6e25a458bb604afc490a9d0d6d6f"
 
 [[files]]
 file = "config/alexscaves_biome_generation/forlorn_hollows.json"
-hash = "5eea375f709ff5d7096b51fdc32b671952e1d2aed9f48c9bd9bc8e50ec2cb7f7"
+hash = "fb7e51a71ce0445c01d73aea808f0086cd06b1568a3572942cbffc83b3527cf1"
 
 [[files]]
 file = "config/alexscaves_biome_generation/magnetic_caves.json"
-hash = "cf811ff0e46881d7993eb4910d9891ff6472554b613d3b3940deb0c6f1e0a779"
+hash = "63dd0995ba943a0177ec84873fb2097fa334aac45dbfeb1cf9a82388d43ec51d"
 
 [[files]]
 file = "config/alexscaves_biome_generation/primordial_caves.json"
-hash = "f0e2da7cf5d77abef1bd270cb7c288e3f57c001005fe41e11d545d948b06474d"
+hash = "b3733f8e1e72a860631b02294253f5527e3bf7a0086d79bfa74d1cd8c8127f48"
 
 [[files]]
 file = "config/alexscaves_biome_generation/toxic_caves.json"
-hash = "d6d7d5becfd20cca48dabcb838021694740bd874fba80a259b05d37bcc720a43"
+hash = "38d12778afec347d4aadd5f04f8865eb341e2088b74c36341e491797949b4042"
 
 [[files]]
 file = "config/amendments-client.toml"
