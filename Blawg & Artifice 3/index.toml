@@ -661,6 +661,14 @@ file = "global_packs/required_data/Content Filtering/pack.mcmeta"
 hash = "1ed401a9ea07104113f40eea086f0dbe7718ba380045d6eeaf1f72274cdedce3"
 
 [[files]]
+file = "global_packs/required_data/MagiChem Mellow Out/data/required.document"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "global_packs/required_data/MagiChem Mellow Out/pack.mcmeta"
+hash = "9f7ab6191a278e178dd6c724cf6ba2f33279deb33a325d658da4b66fd8684044"
+
+[[files]]
 file = "global_packs/required_data/Merciful Beginnings/data/mercy/advancements/given_mercy.json"
 hash = "fa6ec6b68e13e02efe658ee25a9e6c4d0156ff362b76754c2d347b0ae5913675"
 

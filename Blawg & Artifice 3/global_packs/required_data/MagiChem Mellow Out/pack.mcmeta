@@ -1,0 +1,89 @@
+{
+  "pack": {
+    "description": "Too much Magichem progress",
+    "pack_format": 15
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_1/coloring_cauldron"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_1/materia_jar"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_1/materia_manifest"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_1/sublimation_primer"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_1/travelers_compass"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_1/verdigris"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_2/actuator_neutral"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_2/centrifuge"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_2/conjurer"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_2/materia_vessel"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_3/actuator"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_3/gnostic_orb"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_3/radiant_rose"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_3/shimmering_wine"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_3/slumbering_idol"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_4/eldrin_orrery"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_4/grand_centrifuge"
+      },
+      {
+        "path": "recipes/progression/tier_4/grand_fusery"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_4/selenolabe"
+      },
+      {
+        "namespace": "magichem",
+        "path": "recipes/progression/tier_4/vintage_shimmering_wine"
+      }
+    ]
+  }
+}
