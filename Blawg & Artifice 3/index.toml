@@ -222,7 +222,7 @@ hash = "14eb4e8cd105c580403c4e5bc6bba831c81aedcf4e6e04485c74e9d3f253689f"
 
 [[files]]
 file = "config/forgery/features.ini"
-hash = "9ad4907353fbd8d58d380d56fd810d2e48db842ba425978cf89933574bb11676"
+hash = "ca7f595b9bae0ee678bc07e92f604afdcdad3c54c3765e178862a3c75e1110e6"
 
 [[files]]
 file = "config/forgery/fscript.ini"
