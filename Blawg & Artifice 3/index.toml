@@ -946,7 +946,7 @@ metafile = true
 
 [[files]]
 file = "mods/mana-and-artifice.pw.toml"
-hash = "d84ad723cba781c3ee72ede0d184ac334173cce7ddc619564c830fc83a9ce13c"
+hash = "68b8f9bdec681b1b723132d0973c23bf98ae888df7e2669fcd58084a7147079e"
 metafile = true
 
 [[files]]
@@ -961,7 +961,7 @@ metafile = true
 
 [[files]]
 file = "mods/mna-enhanced-mage-armor.pw.toml"
-hash = "063da9c45e462f73d6fa50b13f418631308c07ce5f1074b267e7173d0bca286a"
+hash = "5e7963f8e229dfa4e9e00028552ee4f17b0102cefd0e8aa2fe46a366ff729132"
 metafile = true
 
 [[files]]
@@ -996,7 +996,7 @@ metafile = true
 
 [[files]]
 file = "mods/pocket-repose.pw.toml"
-hash = "60eb9f403cf3225172983f509965a220017fb2293abc3f8b04ead09054d95f05"
+hash = "0a0a614a47d7c6c4167025f45040fb22a66e9d7ea41ce0aaa2988eb0be47756a"
 metafile = true
 
 [[files]]
@@ -1031,12 +1031,12 @@ metafile = true
 
 [[files]]
 file = "mods/reliable-recipes.pw.toml"
-hash = "11edcc84630ef5dfadd5ac5b847d2d5e145ef4914c61962f3dd2de69c2b0a414"
+hash = "2aa5c7d51d17b7ea24a1e2bbd50401c9fdd72f2822fc0ab7b06e510ede220936"
 metafile = true
 
 [[files]]
 file = "mods/reliable-remover.pw.toml"
-hash = "35217cd5957ed99f183584d33d44c53afd1694253e36e15d1ed552d0762561a9"
+hash = "6287f0a2599d07d236fe979dccc6807fde81be0275fe197efc4aacbb8b03f8c8"
 metafile = true
 
 [[files]]
@@ -1051,7 +1051,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "69fe56d2b9c2c1689e8bc90722b539ce888432c27bbe848e8256f65565600011"
+hash = "a64508e4efaffc08dbbac202b048ab0d092decc40ea7a29a6b5183192c092a6a"
 metafile = true
 
 [[files]]

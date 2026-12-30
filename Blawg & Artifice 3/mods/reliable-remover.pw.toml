@@ -1,13 +1,13 @@
 name = "Reliable Remover"
-filename = "reliable_remover-3.10.1-1.20.1-forge.jar"
+filename = "reliable_remover-4.0.0-1.20.1-forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5bc5fa6a31baca9878196c072ae0941f4eadd7e3"
+hash = "ac500e2e21137ce3a0de40f7a60c243fb9b6132e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10171142
+file-id = 10690879
 project-id = 1420447

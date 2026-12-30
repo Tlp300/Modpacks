@@ -1,13 +1,13 @@
 name = "Pocket Repose"
-filename = "pocket-repose-1.6.0-1.20.1-forge.jar"
+filename = "pocket-repose-1.6.2-1.20.1-forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4032c15aa6dab0042e12a8ca1a0e908930848c84"
+hash = "6f984e8f18a8df30d4937b9b981b96c0cca49922"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10546638
+file-id = 10694720
 project-id = 1273003

@@ -1,13 +1,13 @@
 name = "Reliable Recipes"
-filename = "reliable_recipes-3.9.1-1.20.1-forge.jar"
+filename = "reliable_recipes-4.0.0-1.20.1-forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d80bd77970dbdd96117749b71e929f06d91bbeed"
+hash = "4a386bc9988b9875e20cd54acc7e2ac9fce3c790"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10171201
+file-id = 10690342
 project-id = 1414959

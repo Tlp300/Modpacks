@@ -1,13 +1,13 @@
 name = "MnA: Enhanced Mage Armor"
-filename = "enhanced_mage_armor-1.5.0.jar"
+filename = "enhanced_mage_armor-2.0.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9d3c1e2a1e307b1dff4c086e1773001457298a96"
+hash = "748dbbf6426c39b06ac57f6f65ade667d5bb5865"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8304022
+file-id = 10663161
 project-id = 1442678
