@@ -390,7 +390,7 @@ hash = "43a7425a314be7d78c2e31d44ab8f46c5ee824ab10906ab8909923d23646b6ad"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "ed9db745ca3444eece03becd877e836ae39156751b6d20e965e998086c2bb60e"
+hash = "90aa20cc4cdaf89165be52d4e9f39ff01788b8ec1e437ce5c7b7f54ffce25438"
 
 [[files]]
 file = "config/refurbished_furniture.client.toml"
@@ -550,7 +550,7 @@ hash = "7edb62094e65c3055e74548d8e081839397b38d18e643c81291c4695438a1e88"
 
 [[files]]
 file = "config/zeta-common.toml"
-hash = "684816927033626b990f8e277a43c0e24f6ef650cb38f9fee935f974fffd7392"
+hash = "ffcafa5895ffcfe421140eb9905d1d2466b29d0a4bb17d2f7c50023d733c634c"
 
 [[files]]
 file = "config/zipline.json"
