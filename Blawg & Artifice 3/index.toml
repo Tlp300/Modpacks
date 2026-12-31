@@ -118,7 +118,7 @@ hash = "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc"
 
 [[files]]
 file = "config/curios-common.toml"
-hash = "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea"
+hash = "9f9233c04e32c9246f0c366398dd32355f5837bf8255c197f8c72afb97cc1c39"
 
 [[files]]
 file = "config/dummmmmmy-client.toml"
