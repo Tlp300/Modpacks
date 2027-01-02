@@ -390,7 +390,7 @@ hash = "43a7425a314be7d78c2e31d44ab8f46c5ee824ab10906ab8909923d23646b6ad"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "90aa20cc4cdaf89165be52d4e9f39ff01788b8ec1e437ce5c7b7f54ffce25438"
+hash = "2240ad87e62c905e0fbd7a0d9a4043baef52e94db5f1d5ec1fbbff854c411fcd"
 
 [[files]]
 file = "config/refurbished_furniture.client.toml"
